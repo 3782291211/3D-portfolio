@@ -109,12 +109,12 @@ export function Project ({setGlitch, glitch}) {
          <meshStandardMaterial emissive="white" emissiveIntensity={1.02} toneMapped={false} />
      </Text>
 
-     <Html
+     {projects[projectIndex]['link'] && <Html
          wrapperClass="external-link" 
          position={isMobile? [-1.36, -1.75, 0] : [-1.36, -1.8, 0]}
          transform>
             <a href={projects[projectIndex]['link']} target="_blank" rel="noopener noreferrer"><Icon/>{`Click to view ${projects[projectIndex]['project name'].endsWith('API') ? 'API' : 'app'}`}</a>
-      </Html>
+      </Html>}
       <Html
          wrapperClass="external-link"
          position={isMobile? [-0.63, -2, 0] : [-0.63, -2.03, 0]}

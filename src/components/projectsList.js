@@ -106,7 +106,6 @@ advanced error handling,
 relational data models, complex
 SQL join queries, pagination,
 modular routing, and more.`,
-"link": "https://ncnews.vercel.app/api",
 "github": "https://github.com/3782291211/backend-portfolio-project"
     },
     {
